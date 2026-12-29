@@ -1,35 +1,39 @@
 <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Kousei!;" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;I'm+Kousei!" alt="Hi there, I'm Kousei!" />
 </h1>
-  
+
 <h3 align="center">A Rookie Platform Engineer</h3>
 
-<br/>
+<p align="center">
+  I work on cloud infrastructure and observability.<br/>
+  I like making systems easier to ship, run and debug.
+</p>
 
-<div align="center">
- 
-Platform engineer working on cloud infrastructure and observability.
-I like making systems easier to ship, run and debug.
+---
 
-**What I work with**
-☁️ AWS (EKS, EC2, S3, VPC, IAM, ALB, Auto Scaling)
-🐳 Docker and Kubernetes
-📈 Datadog and OpenTelemetry
+### 🧰 What I work with
 
-**Currently learning:** Go 🐹
+- ☁️ **Cloud:**
+- 🐳 **Containers:** Docker and Kubernetes
+- 📈 **Observability:** Datadog and OpenTelemetry
 
-I'm picking up Go to get stronger at programming fundamentals and to see infrastructure from a software engineer's perspective, not just an operator's
-Working on: TBD
+### 🌱 Currently learning: Go
 
- </div>
+I'm picking up Go to get stronger at programming fundamentals and to see infrastructure from a software engineer's perspective, not just an operator's.
+
+---
 
 <h2 align="center">⚒️ Tech Stack ⚒️</h2>
-<br/>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,linux,datadog,opentelemetry,githubactions,git,terraform" />
-    <img src="https://skillicons.dev/icons?i=vscode,notion,python,javascript,cpp,java,androidstudio,html,css" /><br>
-</div>
 
-<br/>
-<hr/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,githubactions,git,go" alt="Platform tools" />
+</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white" alt="Datadog" />
+  <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,cpp,java,html,css,vscode,notion,androidstudio" alt="Languages and tools" />
+</p>
