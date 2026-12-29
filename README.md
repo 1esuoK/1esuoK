@@ -13,7 +13,7 @@
 
 ### 🧰 What I work with
 
-- ☁️ **Cloud:**
+- ☁️ **Cloud:** AWS
 - 🐳 **Containers:** Docker and Kubernetes
 - 📈 **Observability:** Datadog and OpenTelemetry
 
