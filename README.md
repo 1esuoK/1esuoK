@@ -1,5 +1,5 @@
 <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Tri+Tuong+Hoang!;" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Kousei!;" />
 </h1>
   
 <h3 align="center">A Rookie Platform Engineer</h3>
@@ -12,9 +12,9 @@ Platform engineer working on cloud infrastructure and observability.
 I like making systems easier to ship, run and debug.
 
 **What I work with**
-- ☁️ AWS (EKS, EC2, S3, VPC, IAM, ALB, Auto Scaling)
-- 🐳 Docker and Kubernetes
-- 📈 Datadog and OpenTelemetry
+☁️ AWS (EKS, EC2, S3, VPC, IAM, ALB, Auto Scaling)
+🐳 Docker and Kubernetes
+📈 Datadog and OpenTelemetry
 
 **Currently learning:** Go 🐹
 
