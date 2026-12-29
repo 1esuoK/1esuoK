@@ -17,7 +17,7 @@
 - 🐳 **Containers:** Docker and Kubernetes
 - 📈 **Observability:** Datadog and OpenTelemetry
 
-### 🌱 Currently learning: Go
+### 🐹 Currently learning: Go
 
 I'm picking up Go to get stronger at programming fundamentals and to see infrastructure from a software engineer's perspective, not just an operator's.
 
@@ -35,5 +35,5 @@ I'm picking up Go to get stronger at programming fundamentals and to see infrast
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,cpp,java,html,css,vscode,notion,androidstudio" alt="Languages and tools" />
+  <img src="https://skillicons.dev/icons?i=go,python,js,cpp,html,css,vscode,androidstudio" alt="Languages and tools" />
 </p>
